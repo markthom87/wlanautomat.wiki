@@ -1,5 +1,3 @@
-# **WLAN-Automate mit dem Raspberry PI**
-
 Benötigt
 Hardware:
 Raspberry PI 3
